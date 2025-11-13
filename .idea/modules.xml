@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/fiftyone.iml" filepath="$PROJECT_DIR$/.idea/fiftyone.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/WD-Cosine-Dedupe.iml" filepath="$PROJECT_DIR$/.idea/WD-Cosine-Dedupe.iml" />
     </modules>
   </component>
 </project>
